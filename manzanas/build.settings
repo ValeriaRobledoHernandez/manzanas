@@ -1,0 +1,18 @@
+settings =
+{
+    orientation =
+    {
+        default = "portrait",
+        supported = { "portrait", "portraitUpsideDown" },
+    },
+
+    android =
+    {
+        usesPermissions =
+        {
+            "android.permission.INTERNET",
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            "android.permission.READ_EXTERNAL_STORAGE",
+        },
+    },
+}
